@@ -16,6 +16,14 @@ h1 {
     min-height: 30px;
 }
 
+.btns {
+display: flex;
+justify-content: center;
+align-items: center;
+flex-direction: column;
+gap: 5px;
+}
+
 button {
 color : #016f32;
 width: 150px;
